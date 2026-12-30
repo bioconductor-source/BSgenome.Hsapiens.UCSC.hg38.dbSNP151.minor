@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Hsapiens.UCSC.hg38.dbSNP151.minor_0.0.9999.tar.gz",
+  "maintainer": "Jean-Philippe Fortin <fortin946@gmail.com>",
+  "package": "BSgenome.Hsapiens.UCSC.hg38.dbSNP151.minor",
+  "source_ver": "src/contrib/BSgenome.Hsapiens.UCSC.hg38.dbSNP151.minor_0.0.9999.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Hsapiens.UCSC.hg38.dbSNP151.minor_0.0.9999.tar.gz",
+  "version": "0.0.9999"
+}
